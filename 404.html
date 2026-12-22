@@ -169,6 +169,40 @@ img,video{max-width:100%}
   .page{padding-left:16px;padding-right:16px}
   .card{padding:20px}
 }
+
+/* ===== premium polish v5 ===== */
+.btn{position:relative;overflow:hidden;letter-spacing:.2px}
+.btn-buy{font-size:17px;padding:18px 34px}
+.btn-buy::after{content:"";position:absolute;top:0;left:-80%;width:55%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.55),transparent);transform:skewX(-20deg);animation:btnshine 3.6s ease-in-out infinite}
+@keyframes btnshine{0%,55%{left:-80%}85%,100%{left:130%}}
+.btn:active{transform:scale(.97)}
+.card,.dn-card,.guide-card,.video-card,.flavor{transition:transform .35s var(--ease),box-shadow .35s var(--ease),border-color .35s}
+.card:hover,.dn-card:hover,.guide-card:hover,.flavor:hover{transform:translateY(-5px);box-shadow:0 26px 54px rgba(160,40,70,.20);border-color:var(--rose)}
+h2{margin-top:72px}
+h2::after{content:"";display:block;width:64px;height:3px;margin:16px auto 0;border-radius:99px;background:linear-gradient(90deg,var(--rose2),var(--gold))}
+.sub{font-size:17px;line-height:1.7}
+.kicker{box-shadow:0 8px 22px rgba(232,58,85,.14)}
+img{border-radius:inherit}
+.faq details,.faq-item{transition:border-color .3s,box-shadow .3s}
+footer{margin-top:84px;padding:0 6px 8px}
+.foot{border-top:1px solid var(--line);padding:44px 10px 30px;text-align:center;background:linear-gradient(180deg,transparent,var(--chip-bg));border-radius:34px 34px 0 0}
+.foot .fbrand{font-size:34px}
+.foot-tag{color:var(--muted);font-size:14px;margin-top:4px}
+.foot-nav{display:flex;flex-wrap:wrap;gap:8px 10px;justify-content:center;margin:24px auto 6px;max-width:680px}
+.foot-nav a{color:var(--text);text-decoration:none;font-weight:700;font-size:14px;padding:9px 16px;border:1px solid var(--line);border-radius:999px;background:var(--card);transition:transform .2s var(--ease),border-color .2s,color .2s}
+.foot-nav a:hover{transform:translateY(-2px);border-color:var(--rose);color:var(--rose-ink)}
+.foot-cta{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin:22px 0 8px}
+.foot-cta .btn{padding:14px 26px;font-size:15px}
+.foot-social{display:flex;gap:18px;justify-content:center;margin:16px 0 4px;font-weight:700;font-size:14px}
+.foot-social a{color:var(--rose-ink);text-decoration:none}
+.foot-social a:hover{text-decoration:underline}
+.foot-legal{max-width:640px;margin:18px auto 0;font-size:12.5px;line-height:1.7;color:var(--muted)}
+@media (prefers-reduced-motion:reduce){.btn-buy::after{animation:none}.card:hover,.dn-card:hover,.guide-card:hover,.flavor:hover,.foot-nav a:hover{transform:none}}
+
+.fbrand{font-family:var(--display);font-size:30px;font-weight:700}
+.fbrand em{font-style:italic;color:var(--rose-ink)}
+.btn-buy{background:linear-gradient(135deg,#ff7a59,#e83a55 48%,#c9932b);color:#fff;box-shadow:0 16px 38px rgba(232,58,85,.42)}
+.btn-wa{background:linear-gradient(135deg,#2ee06f,#1fbf5f);color:var(--wa-ink);box-shadow:0 16px 38px rgba(31,191,95,.38)}
 </style>
 </head>
 <body>
@@ -211,6 +245,30 @@ img,video{max-width:100%}
     <p>O link pode ter mudado de endereço. Volte para a página inicial ou conheça minha rotina com o Sekey Day e o Sekey Night.</p>
     <p><a class="btn" href="/">Página inicial</a> <a class="btn ghost" href="/sekey">Conhecer o Sekey</a></p>
     <p class="links"><a href="/sekey-day-funciona">Sekey Day funciona?</a> · <a href="/sekey-night-funciona">Sekey Night funciona?</a> · <a href="/como-tomar-sekey">Como tomar Sekey</a> · <a href="/sekey-day-ou-night">Day ou Night?</a></p>
+  <footer>
+    <div class="foot">
+      <p class="fbrand">Biah <em>Ferreira</em></p>
+      <p class="foot-tag">Beleza · Moda · Lifestyle — Rio de Janeiro</p>
+      <nav class="foot-nav" aria-label="Páginas do site">
+        <a href="/">Início</a>
+        <a href="/sekey">Conhecer o Sekey</a>
+        <a href="/sekey-day-funciona">Sekey Day funciona?</a>
+        <a href="/sekey-night-funciona">Sekey Night funciona?</a>
+        <a href="/como-tomar-sekey">Como tomar Sekey</a>
+        <a href="/sekey-day-ou-night">Day ou Night?</a>
+      </nav>
+      <div class="foot-cta">
+        <a class="btn btn-buy" href="https://pv.b4you.com.br/pages/7622e6c3-ff9f-4cfc-802b-09aa9a764492/qEMtVMqiC9" target="_blank" rel="noopener sponsored">🛒 Quero comprar agora</a>
+        <a class="btn btn-wa" href="https://chat.whatsapp.com/EsIDN3zFjqgGAZAeGKTzhX" target="_blank" rel="noopener">💬 Tirar dúvidas no grupo</a>
+      </div>
+      <div class="foot-social">
+        <a href="https://www.instagram.com/biah.ferreira__" target="_blank" rel="noopener">Instagram @biah.ferreira__</a>
+        <a href="https://www.youtube.com/@biah.ferreira" target="_blank" rel="noopener">YouTube @biah.ferreira</a>
+      </div>
+      <p class="foot-legal">Esta página conta a experiência pessoal da Biah Ferreira, revendedora, e não é o site oficial da marca Sekey. Suplemento alimentar não é medicamento, não substitui refeições nem acompanhamento profissional. Não indicado para gestantes, lactantes e crianças; uso adulto. A experiência de rotina varia de pessoa para pessoa.</p>
+      <p class="foot-legal">Rio de Janeiro · © <span id="y"></span> Biah Ferreira</p>
+    </div>
+  </footer>
   </main>
 </div>
 <script>

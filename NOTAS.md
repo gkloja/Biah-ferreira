@@ -13,3 +13,6 @@ Gabriel enviou o guia oficial de parceiras. Aproveitado no site, reescrito: sabo
 
 ## Link de compra de parceira (2026-12-22)
 Gabriel enviou o link oficial de compra da parceira Biah (loja oficial via B4You): https://pv.b4you.com.br/pages/7622e6c3-ff9f-4cfc-802b-09aa9a764492/qEMtVMqiC9 — a pessoa escolhe o produto e compra direto. Botões "Quero comprar agora"/"Comprar na loja oficial" adicionados ao site com rel="noopener sponsored", ao lado do caminho do grupo de WhatsApp (dúvidas/acompanhamento). Sem preço, promessa ou urgência falsa no texto ao redor.
+
+## Verificação do link de compra + polish v5 (2026-12-22)
+Gabriel suspeitou que o botão não usava o link de afiliada. Verificação caractere a caractere nos arquivos locais e no HTML ao vivo: todos os botões de compra já apontavam exatamente para https://pv.b4you.com.br/pages/7622e6c3-ff9f-4cfc-802b-09aa9a764492/qEMtVMqiC9 (8 botões; nenhum href b4you divergente; grupo WhatsApp separado e correto). Polish v5: brilho animado no botão de compra, hover com elevação nos cards, divisor dourado nos títulos de seção, rodapé profissional completo (navegação, compra/grupo, sociais, avisos) nas 6 páginas + 404 — com isso, 15 botões de compra no total, todos no link exato.
