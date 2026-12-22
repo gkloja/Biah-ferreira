@@ -293,6 +293,48 @@ html[data-theme="dark"] .aviso .aicon{color:#ffd166}
 .ing-icons span{display:inline-flex;align-items:center;gap:7px;font-size:12.5px;font-weight:700;padding:7px 12px;border-radius:999px;background:rgba(255,255,255,.2);border:1px solid rgba(255,255,255,.42)}
 .ing-icons svg{width:15px;height:15px;flex:none}
 @media(prefers-reduced-motion:reduce){.jar,.stage .sun{animation:none}}
+
+/* ---------- guias (páginas de dúvida) ---------- */
+.crumbs{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-top:20px;font-size:13px;color:var(--soft)}
+.crumbs a{color:var(--rose-ink);text-decoration:none;font-weight:700}
+.crumbs a:hover{text-decoration:underline}
+.hero-guide{text-align:center;padding:26px 0 4px}
+.hero-guide h1{font-size:clamp(40px,9vw,66px);margin:18px 0 14px}
+.hero-guide .lead{max-width:640px;margin:0 auto}
+.hero-single{position:relative;margin:30px auto 6px;max-width:520px;border-radius:36px;overflow:hidden;border:1px solid var(--line);box-shadow:var(--shadow);padding:36px 16px 28px;text-align:center}
+.hero-single .jar{width:min(210px,52vw)}
+.verdict{max-width:680px;margin:26px auto 0;text-align:left}
+.verdict .vtag{display:inline-block;font-size:10.5px;font-weight:900;letter-spacing:2px;text-transform:uppercase;color:var(--rose-ink);background:var(--chip-bg);border:1px solid var(--line);padding:6px 13px;border-radius:999px;margin-bottom:12px}
+.prose{max-width:680px;margin:0 auto}
+.prose h2{text-align:left;margin:46px 0 10px;font-size:clamp(29px,6vw,40px)}
+.prose p{color:var(--muted);font-size:16.5px;margin:10px 0}
+.prose p strong,.prose li strong{color:var(--text)}
+.prose ul{list-style:none;margin:14px 0}
+.prose ul li{position:relative;padding:9px 0 9px 32px;color:var(--muted);font-size:16px;border-top:1px solid var(--line)}
+.prose ul li:first-child{border-top:none}
+.prose ul li::before{content:"✦";position:absolute;left:4px;color:var(--rose-ink);font-weight:900}
+.prose a{color:var(--rose-ink);font-weight:700}
+.two-col{display:grid;grid-template-columns:1fr 1fr;gap:14px;max-width:760px;margin:18px auto 0}
+.mini-card{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:24px;backdrop-filter:blur(10px)}
+.mini-card h3{font-family:var(--display);font-size:27px;font-weight:700;margin-bottom:8px}
+.mini-card p,.mini-card li{color:var(--muted);font-size:15px}
+.mini-card ul{list-style:none;margin-top:8px}
+.mini-card ul li{position:relative;padding:6px 0 6px 26px;border-top:1px solid var(--line)}
+.mini-card ul li:first-child{border-top:none}
+.mini-card ul li::before{content:"✓";position:absolute;left:2px;font-weight:900;color:var(--rose-ink)}
+.mini-card.no ul li::before{content:"✕";color:#d92b4f}
+@media(max-width:640px){.two-col{grid-template-columns:1fr}}
+.guides{max-width:760px;margin:18px auto 0;display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.guide-card{display:block;text-decoration:none;color:var(--text);background:var(--card);border:1px solid var(--line);border-radius:22px;padding:20px 22px;backdrop-filter:blur(10px);transition:transform .25s var(--ease),box-shadow .25s,border-color .25s}
+.guide-card:hover{transform:translateY(-4px);box-shadow:0 20px 42px rgba(0,0,0,.16);border-color:var(--rose)}
+.guide-card small{display:block;font-size:10px;font-weight:900;letter-spacing:1.8px;text-transform:uppercase;color:var(--rose-ink);margin-bottom:6px}
+.guide-card b{display:block;font-family:var(--display);font-size:24px;font-weight:700;line-height:1.15}
+.guide-card span{display:block;font-size:14px;color:var(--muted);margin-top:5px}
+.guide-card .go{display:inline-block;margin-top:10px;font-weight:800;font-size:14px;color:var(--gold-ink)}
+.guide-card[aria-current="page"]{border-color:var(--rose);box-shadow:0 0 0 2px var(--chip-bg)}
+@media(max-width:640px){.guides{grid-template-columns:1fr}}
+.cta-box{max-width:680px;margin:44px auto 0;text-align:center}
+.cta-box .actions{justify-content:center;margin-top:18px}
 </style>
 </head>
 <body>
@@ -512,6 +554,19 @@ html[data-theme="dark"] .aviso .aicon{color:#ffd166}
       <span><b>YouTube</b><span>@biah.ferreira</span></span>
     </a>
   </div>
+
+
+  <section class="reveal" aria-label="Guias sobre o Sekey">
+    <h2>Continue <span class="grad">lendo</span></h2>
+    <p class="sub">Todas as dúvidas sobre o Sekey, respondidas uma a uma — sem promessa milagrosa.</p>
+    <div class="guides">
+<a class="guide-card" href="/sekey" aria-current="page"><small>Página principal</small><b>Sekey Day & Night: minha experiência</b><span>O que é, sabores, rotina e como comprar com acompanhamento.</span><span class="go">Você está aqui</span></a>
+<a class="guide-card" href="/sekey-day-funciona"><small>Dúvida · manhã</small><b>Sekey Day funciona?</b><span>Cafeína, chá verde e café verde: o que esperar da rotina da manhã.</span><span class="go">Ler agora →</span></a>
+<a class="guide-card" href="/sekey-night-funciona"><small>Dúvida · noite</small><b>Sekey Night funciona?</b><span>Melatonina e chocolate belga: como ele entra no fechar do dia.</span><span class="go">Ler agora →</span></a>
+<a class="guide-card" href="/como-tomar-sekey"><small>Passo a passo</small><b>Como tomar o Sekey</b><span>Horários, preparo conforme o rótulo e as dúvidas mais comuns.</span><span class="go">Ler agora →</span></a>
+<a class="guide-card" href="/sekey-day-ou-night"><small>Comparativo</small><b>Sekey Day ou Night: qual escolher?</b><span>Qual combina com a sua rotina — ou se vale começar com os dois.</span><span class="go">Ler agora →</span></a>
+    </div>
+  </section>
 
   <footer>
     <p class="fbrand">Biah <em>Ferreira</em></p>
