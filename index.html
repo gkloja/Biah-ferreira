@@ -246,6 +246,12 @@ html{scroll-behavior:auto}
 @media(max-width:640px){.guides{grid-template-columns:1fr}}
 .cta-box{max-width:680px;margin:44px auto 0;text-align:center}
 .cta-box .actions{justify-content:center;margin-top:18px}
+
+.product-photo{position:relative;z-index:2;width:min(250px,58vw);height:auto;aspect-ratio:1;object-fit:cover;border-radius:30px;border:4px solid rgba(255,255,255,.75);box-shadow:0 26px 44px rgba(0,0,0,.35);animation:jarFloat 5s ease-in-out infinite}
+.product-photo-night{animation-delay:1.3s}
+.hero-single .product-photo{width:min(300px,72vw)}
+img.mini-jar{aspect-ratio:1;object-fit:cover;border-radius:22px;border:3px solid rgba(255,255,255,.7);box-shadow:0 16px 28px rgba(0,0,0,.32)}
+@media(prefers-reduced-motion:reduce){.product-photo{animation:none}}
 </style>
 </head>
 <body>
@@ -343,20 +349,7 @@ html{scroll-behavior:auto}
     <p class="sub">Dois momentos do meu dia, dois rituais — simples assim.</p>
     <div class="dn">
       <article class="dn-card dn-day">
-        <svg class="mini-jar" viewBox="0 0 200 250" role="img" aria-label="Ilustração de pote Sekey Day">
-<defs><linearGradient id="jbrd" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff8a5c"/><stop offset="1" stop-color="#e83a55"/></linearGradient>
-<linearGradient id="jlrd" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#fff1e6"/></linearGradient></defs>
-<ellipse cx="100" cy="238" rx="62" ry="9" fill="rgba(0,0,0,.28)"/>
-<rect x="42" y="18" width="116" height="34" rx="12" fill="url(#jlrd)"/>
-<path d="M52 24v22M68 24v22M84 24v22M100 24v22M116 24v22M132 24v22M148 24v22" stroke="rgba(0,0,0,.10)" stroke-width="5" stroke-linecap="round"/>
-<path d="M36 62c0-8 7-13 15-13h98c8 0 15 5 15 13v158c0 13-10 22-23 22H59c-13 0-23-9-23-22z" fill="url(#jbrd)"/>
-<path d="M48 66c-4 52-4 104 2 158" stroke="rgba(255,255,255,.5)" stroke-width="10" stroke-linecap="round" fill="none"/>
-<rect x="52" y="86" width="96" height="104" rx="18" fill="#fff7f2"/>
-<circle cx="100" cy="112" r="17" fill="#d92b4f"/><text x="100" y="119" text-anchor="middle" font-size="19" fill="#fff" font-family="Outfit,sans-serif" font-weight="800">☀</text>
-<text x="100" y="150" text-anchor="middle" font-size="17.5" fill="#33121c" font-family="Outfit,sans-serif" font-weight="900">Sekey Day</text>
-<text x="100" y="168" text-anchor="middle" font-size="8.6" letter-spacing="1.4" fill="#d92b4f" font-family="Outfit,sans-serif" font-weight="800">MORANGO · BERRY</text>
-<rect x="76" y="178" width="48" height="3" rx="2" fill="#d92b4f" opacity=".55"/>
-<circle cx="38" cy="150" r="17" fill="#ff3355"/><path d="M38 132c2-8 10-12 16-11-3 7-9 11-16 11zm0 0c-2-8-10-12-16-11 3 7 9 11 16 11z" fill="#2fbf71"/><circle cx="32" cy="146" r="2" fill="#ffd9de"/><circle cx="43" cy="153" r="2" fill="#ffd9de"/><circle cx="36" cy="159" r="2" fill="#ffd9de"/></svg>
+        <img class="mini-jar" src="img/sekey-day-berry.svg" width="900" height="900" loading="lazy" alt="Pote do Sekey Day sabor berry, suplemento alimentar em pó">
         <div class="orb" aria-hidden="true"></div>
         <span class="dn-tag">☀ Manhã</span>
         <h3>Sekey Day</h3>
@@ -365,20 +358,7 @@ html{scroll-behavior:auto}
         <div class="ing"><span>Cafeína</span><span>Chá verde</span><span>Café verde</span></div>
       </article>
       <article class="dn-card dn-night">
-        <svg class="mini-jar" viewBox="0 0 200 250" role="img" aria-label="Ilustração de pote Sekey Night">
-<defs><linearGradient id="jbrn" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4a2b7a"/><stop offset="1" stop-color="#1c0f38"/></linearGradient>
-<linearGradient id="jlrn" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#efe9ff"/></linearGradient></defs>
-<ellipse cx="100" cy="238" rx="62" ry="9" fill="rgba(0,0,0,.28)"/>
-<rect x="42" y="18" width="116" height="34" rx="12" fill="url(#jlrn)"/>
-<path d="M52 24v22M68 24v22M84 24v22M100 24v22M116 24v22M132 24v22M148 24v22" stroke="rgba(0,0,0,.10)" stroke-width="5" stroke-linecap="round"/>
-<path d="M36 62c0-8 7-13 15-13h98c8 0 15 5 15 13v158c0 13-10 22-23 22H59c-13 0-23-9-23-22z" fill="url(#jbrn)"/>
-<path d="M48 66c-4 52-4 104 2 158" stroke="rgba(255,255,255,.5)" stroke-width="10" stroke-linecap="round" fill="none"/>
-<rect x="52" y="86" width="96" height="104" rx="18" fill="#f4efff"/>
-<circle cx="100" cy="112" r="17" fill="#5b3a9e"/><text x="100" y="119" text-anchor="middle" font-size="19" fill="#fff" font-family="Outfit,sans-serif" font-weight="800">☾</text>
-<text x="100" y="150" text-anchor="middle" font-size="17.5" fill="#33121c" font-family="Outfit,sans-serif" font-weight="900">Sekey Night</text>
-<text x="100" y="168" text-anchor="middle" font-size="8.6" letter-spacing="1.4" fill="#5b3a9e" font-family="Outfit,sans-serif" font-weight="800">CHOCOLATE BELGA</text>
-<rect x="76" y="178" width="48" height="3" rx="2" fill="#5b3a9e" opacity=".55"/>
-<g transform="rotate(-14 42 150)"><rect x="24" y="132" width="36" height="36" rx="7" fill="#5a3421"/><path d="M42 132v36M24 150h36" stroke="#3c2013" stroke-width="4"/><rect x="29" y="137" width="9" height="9" rx="2" fill="#7a4a2d"/></g><path d="M150 128l2.5 7 7 2.5-7 2.5-2.5 7-2.5-7-7-2.5 7-2.5z" fill="#ffe9a8"/></svg>
+        <img class="mini-jar" src="img/sekey-night-chocolate.svg" width="900" height="900" loading="lazy" alt="Pote do Sekey Night sabor chocolate belga, suplemento alimentar em pó">
         <div class="orb" aria-hidden="true"></div>
         <span class="dn-tag">☾ Noite</span>
         <h3>Sekey Night</h3>
