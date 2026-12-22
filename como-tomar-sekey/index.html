@@ -1,12 +1,13 @@
 <!DOCTYPE html>
-<html lang="pt-BR" data-theme="dark">
+<html lang="pt-BR" data-theme="light">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Como tomar o Sekey: horários, preparo e dúvidas | Biah Ferreira</title>
 <meta name="description" content="Como tomar o Sekey Day e o Night: horários, preparo conforme o rótulo, pode tomar os dois no mesmo dia, substitui refeição e outros cuidados.">
 <link rel="canonical" href="https://biahferreira.vercel.app/como-tomar-sekey">
-<meta name="theme-color" content="#12040a">
+<meta name="theme-color" content="#fff6f1">
+<meta name="color-scheme" content="light">
 <meta name="author" content="Biah Ferreira">
 <meta name="robots" content="index, follow">
 <meta property="og:type" content="article">
@@ -24,7 +25,7 @@
 <meta name="twitter:image" content="https://biahferreira.vercel.app/og.jpg">
 <link rel="icon" href="../favicon.png" type="image/png">
 <link rel="apple-touch-icon" href="../og.jpg">
-<script>(function(){try{var t=localStorage.getItem('biah-theme');if(t!=='light'&&t!=='dark'){t=window.matchMedia&&matchMedia('(prefers-color-scheme: light)').matches?'light':'dark';}document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
+<script>try{localStorage.removeItem('biah-theme');}catch(e){}document.documentElement.setAttribute('data-theme','light');</script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Outfit:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
 <script type="application/ld+json">
 {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Posso tomar o Sekey Day e o Night no mesmo dia?", "acceptedAnswer": {"@type": "Answer", "text": "Sim. Eles foram pensados como dupla complementar: o Day de manhã, com cafeína, e o Night à noite, com melatonina. Cada um no seu horário."}}, {"@type": "Question", "name": "Qual é a dose certa do Sekey?", "acceptedAnswer": {"@type": "Answer", "text": "A medida e o modo de preparo são os impressos no rótulo do seu pote — podem variar por versão e sabor. Siga o rótulo e, em caso de dúvida, pergunte no grupo antes de tomar."}}, {"@type": "Question", "name": "Sekey substitui refeição?", "acceptedAnswer": {"@type": "Answer", "text": "Não. É um suplemento alimentar em pó para acompanhar a rotina, não um substituto de refeição."}}, {"@type": "Question", "name": "Posso tomar o Sekey Day à noite?", "acceptedAnswer": {"@type": "Answer", "text": "Não é o ideal: ele tem cafeína e foi pensado para o começo do dia. À noite, o produto da dupla é o Night."}}, {"@type": "Question", "name": "Gestante pode tomar Sekey?", "acceptedAnswer": {"@type": "Answer", "text": "Não é indicado para gestantes, lactantes e crianças. A idade mínima recomendada divulgada é 19 anos. Quem tem alguma condição de saúde deve falar com um profissional de saúde antes."}}, {"@type": "Question", "name": "Como compro e quem entrega?", "acceptedAnswer": {"@type": "Answer", "text": "Você pode comprar direto pelo botão de compra desta página, que leva à loja oficial da Sekey pelo link de parceira da Biah. A entrega é da loja, com rastreio, e o acompanhamento da rotina é no grupo do WhatsApp."}}]}
@@ -33,20 +34,10 @@
 {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Início", "item": "https://biahferreira.vercel.app/"}, {"@type": "ListItem", "position": 2, "name": "Sekey Day e Night", "item": "https://biahferreira.vercel.app/sekey"}, {"@type": "ListItem", "position": 3, "name": "Como tomar o Sekey", "item": "https://biahferreira.vercel.app/como-tomar-sekey"}]}
 </script>
 <style>
-:root{
+:root{color-scheme:light;
 --font:'Outfit',system-ui,-apple-system,sans-serif;--display:'Cormorant Garamond',Georgia,serif;
 --rose:#ff6b81;--rose2:#e83a55;--gold:#f0c9a0;--wa:#1fbf5f;--wa-ink:#04331a;
 --radius:26px;--ease:cubic-bezier(.22,.9,.3,1);
-}
-html[data-theme="dark"]{
---bg:#12040a;--bg2:#1d0712;--text:#fff5f5;--muted:#e6c6c6;--soft:#c9a3a8;
---card:rgba(255,255,255,.055);--card-solid:#22101a;--line:rgba(255,140,160,.26);
---gold-ink:#f0c9a0;--rose-ink:#ff8fa0;--chip-bg:rgba(232,58,85,.16);
---bar:rgba(18,4,10,.78);--shadow:0 30px 70px rgba(0,0,0,.55);
---glow1:rgba(232,58,85,.34);--glow2:rgba(240,180,100,.15);--glow3:rgba(150,60,180,.18);
---ghost-bg:rgba(255,255,255,.06);--warn-bg:rgba(255,193,7,.10);--warn-line:rgba(255,193,7,.4);
---grad-text:linear-gradient(112deg,#ffffff 0%,#ff8fa0 45%,#f0c9a0 100%);
---toggle-bg:rgba(255,255,255,.08);
 }
 html[data-theme="light"]{
 --bg:#fff6f1;--bg2:#ffe9e2;--text:#33121c;--muted:#6d4350;--soft:#8a5f6b;
@@ -81,18 +72,8 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var
 .brand-txt small{display:block;font-family:var(--font);font-size:8.5px;font-weight:800;letter-spacing:1.8px;text-transform:uppercase;color:var(--soft);margin-top:3px}
 .top-actions{display:flex;align-items:center;gap:8px}
 .chip{display:inline-flex;align-items:center;gap:6px;font-size:9px;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#0d7a44;padding:7px 11px;border-radius:999px;background:rgba(37,211,102,.14);border:1px solid rgba(37,211,102,.4)}
-html[data-theme="dark"] .chip{color:#8ff5bb}
 .chip i{width:6px;height:6px;border-radius:50%;background:#25d366;box-shadow:0 0 8px #25d366;animation:blink 1.6s ease infinite}
 @keyframes blink{50%{opacity:.3}}
-.toggle{display:inline-flex;align-items:center;gap:7px;border:1px solid var(--line);background:var(--toggle-bg);color:var(--text);font-family:var(--font);font-size:12px;font-weight:700;padding:9px 14px;border-radius:999px;cursor:pointer;transition:transform .2s var(--ease),box-shadow .2s}
-.toggle:hover{transform:translateY(-1px);box-shadow:0 10px 24px rgba(0,0,0,.18)}
-.toggle svg{width:16px;height:16px;flex:none}
-.toggle .icon-sun{display:none}
-html[data-theme="light"] .toggle .icon-sun{display:block}
-html[data-theme="light"] .toggle .icon-moon{display:none}
-.toggle .lbl-dark{display:none}
-html[data-theme="light"] .toggle .lbl-dark{display:inline}
-html[data-theme="light"] .toggle .lbl-light{display:none}
 /* ---------- typography / sections ---------- */
 .kicker{display:inline-flex;align-items:center;gap:8px;font-size:10.5px;font-weight:800;letter-spacing:2.4px;text-transform:uppercase;color:var(--rose-ink);padding:7px 15px;border-radius:999px;background:var(--chip-bg);border:1px solid var(--line)}
 h1{font-family:var(--display);font-size:clamp(46px,10.5vw,78px);font-weight:700;line-height:.96;letter-spacing:-.5px}
@@ -185,7 +166,6 @@ footer .fbrand em{font-style:italic;color:var(--rose-ink)}
 .benefit{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:20px 16px;text-align:center;transition:transform .25s var(--ease)}
 .benefit:hover{transform:translateY(-4px)}
 .benefit .bicon{width:46px;height:46px;margin:0 auto 10px;display:grid;place-items:center;border-radius:50%;background:rgba(37,211,102,.16);color:#0d9a4c}
-html[data-theme="dark"] .benefit .bicon{color:#4be38a}
 .benefit .bicon svg{width:23px;height:23px}
 .benefit b{display:block;font-size:15px;margin-bottom:3px}
 .benefit span{font-size:13px;color:var(--muted)}
@@ -236,7 +216,6 @@ html{scroll-behavior:auto}
 .tstep p{color:var(--muted);font-size:15px;margin-top:3px}
 .aviso{background:var(--warn-bg);border:1.5px solid var(--warn-line);border-radius:22px;padding:22px 24px;display:flex;gap:16px;align-items:flex-start}
 .aviso .aicon{flex:none;width:44px;height:44px;display:grid;place-items:center;border-radius:14px;background:rgba(255,193,7,.25);color:#9a7200;font-size:22px;font-weight:900}
-html[data-theme="dark"] .aviso .aicon{color:#ffd166}
 .faq details{background:var(--card);border:1px solid var(--line);border-radius:18px;margin:11px 0;overflow:hidden;backdrop-filter:blur(10px);transition:border-color .25s,box-shadow .25s}
 .faq details[open]{border-color:var(--rose);box-shadow:0 16px 38px rgba(0,0,0,.14)}
 .faq summary{list-style:none;cursor:pointer;font-weight:800;font-size:16px;padding:18px 54px 18px 20px;position:relative}
@@ -406,11 +385,10 @@ img.mini-jar{aspect-ratio:1;object-fit:cover;border-radius:22px;border:3px solid
   .nav-sub{position:static;transform:none;opacity:1;visibility:visible;min-width:0;padding:2px 0 6px 14px;border:0;background:transparent;backdrop-filter:none;-webkit-backdrop-filter:none;box-shadow:none}
   .nav-cta{justify-content:center;margin-top:8px;padding:14px;font-size:15px}
 }
-@media(max-width:520px){.toggle .lbl-light,.toggle .lbl-dark{display:none}.toggle{padding:10px 12px}.brand-txt{font-size:18px}.avatar{width:36px;height:36px}}
+@media(max-width:520px){.brand-txt{font-size:18px}.avatar{width:36px;height:36px}}
 @media(prefers-reduced-motion:reduce){.mainnav,.nav-sub,.nav-drop-btn svg{transition:none}}
 
 /* ---------- menu v2: fundo sólido, maior e legível ---------- */
-html[data-theme="dark"]{--bar:rgba(29,7,18,.97);--bar-solid:#1d0712;--bar-line:rgba(255,150,170,.38)}
 html[data-theme="light"]{--bar:rgba(255,251,248,.97);--bar-solid:#fffbf8;--bar-line:rgba(180,60,85,.30)}
 [id]{scroll-margin-top:122px}
 .topbar{top:10px;min-height:70px;padding:10px 12px 10px 16px;gap:12px;background:var(--bar);border:1.5px solid var(--bar-line);box-shadow:0 18px 44px rgba(0,0,0,.30),0 2px 10px rgba(0,0,0,.16);backdrop-filter:blur(10px) saturate(1.15);-webkit-backdrop-filter:blur(10px) saturate(1.15)}
@@ -428,8 +406,6 @@ html[data-theme="light"] .nav-sub{box-shadow:0 30px 64px rgba(140,45,70,.30),0 4
 .nav-sub .nicon{width:40px;height:40px;border-radius:13px;font-size:18px}
 .nav-cta{min-height:48px;font-size:14.5px;padding:13px 20px;margin-left:4px}
 .nav-cta svg{width:18px;height:18px}
-.toggle{min-height:48px;font-size:13.5px;padding:12px 17px;border-width:1.5px}
-.toggle svg{width:18px;height:18px}
 .burger{width:48px;height:48px;border-width:1.5px}
 .burger svg{width:23px;height:23px}
 .chip{font-size:10px;padding:9px 13px}
@@ -445,15 +421,13 @@ img,video{max-width:100%}
   .nav-sub a{min-height:58px;font-size:16px;padding:13px 14px}
   .nav-sub a small{font-size:13.5px}
   .nav-cta{min-height:56px;justify-content:center;margin:10px 0 2px;padding:16px;font-size:16px}
-  .toggle{min-height:48px;padding:12px 14px}
-  h2{margin-top:52px}
+    h2{margin-top:52px}
   .card{padding:22px}
 }
 @media(max-width:520px){
   .brand-txt{font-size:20px}
   .avatar{width:42px;height:42px}
-  .toggle{padding:12px}
-  .page{padding-left:16px;padding-right:16px}
+    .page{padding-left:16px;padding-right:16px}
   .card{padding:20px}
 }
 
@@ -527,11 +501,6 @@ footer{margin-top:84px;padding:0 6px 8px}
     </nav>
     <div class="top-actions">
       <span class="chip"><i></i> Online</span>
-      <button class="toggle" id="themeToggle" type="button" aria-label="Alternar entre modo claro e escuro">
-        <svg class="icon-moon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
-        <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2" fill="currentColor" stroke="none"/><path d="M12 2.5v2.4M12 19.1v2.4M2.5 12h2.4M19.1 12h2.4M5 5l1.7 1.7M17.3 17.3L19 19M19 5l-1.7 1.7M6.7 17.3L5 19"/></svg>
-        <span class="lbl-light">Claro</span><span class="lbl-dark">Escuro</span>
-      </button>
       <button class="burger" type="button" aria-label="Abrir ou fechar o menu" aria-expanded="false" aria-controls="menuPrincipal">
         <svg class="icon-open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h10"/></svg>
         <svg class="icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
@@ -694,15 +663,6 @@ footer{margin-top:84px;padding:0 6px 8px}
 <script>
 document.getElementById('y').textContent=new Date().getFullYear();
 (function(){
-  var btn=document.getElementById('themeToggle');
-  function syncMeta(){var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute('content',document.documentElement.getAttribute('data-theme')==='light'?'#fff6f1':'#12040a');}
-  syncMeta();
-  if(btn)btn.addEventListener('click',function(){
-    var next=document.documentElement.getAttribute('data-theme')==='light'?'dark':'light';
-    document.documentElement.setAttribute('data-theme',next);
-    try{localStorage.setItem('biah-theme',next);}catch(e){}
-    syncMeta();
-  });
   var els=document.querySelectorAll('.reveal');
   if('IntersectionObserver' in window){
     var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{threshold:.12});
