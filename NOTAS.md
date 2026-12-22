@@ -7,3 +7,6 @@ Se a marca um dia revogar ou enviar material próprio, substituir/remover essas 
 
 ## Upgrade v4 (2026-12-22)
 Novas fotos oficiais incorporadas com a mesma autorização: lifestyle Day Berry, preparo do Day com mixer, Night ao lado de livro, coqueteleira Sekey e lifestyle Night Chocolate Belga — baixadas das páginas oficiais dos produtos Day/Night em sekeyoficial.com.br, otimizadas e embutidas em `img/*.svg`. Nenhum banner com promessa de resultado foi usado.
+
+## Guia Oficial da Parceira Hust (2026-12-22)
+Gabriel enviou o guia oficial de parceiras. Aproveitado no site, reescrito: sabores completos da linha (Day morango/melancia/limão; Night chocolate belga/maracujá/abacaxi), compra pela loja oficial com entrega/rastreio e acompanhamento da Biah, marca criada por mulheres e perfil oficial @eisekey. NÃO publicado: comissões, carreira, premiações, scripts/ganchos internos e alegações de resultado do guia — o site mantém o padrão honesto (rotina, composição, experiência, cuidados), alinhado à regra de comunicação responsável do próprio guia.
