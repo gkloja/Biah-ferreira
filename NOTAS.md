@@ -22,3 +22,6 @@ Gabriel relatou um "Quero comprar agora" levando para /como-tomar-sekey e achou 
 
 ## Domínio próprio (2026-12-22)
 Domínio biahferreira.com.br instalado na Vercel; biahferreira.vercel.app redireciona para https://www.biahferreira.com.br (base canônica). Canonical, Open Graph/Twitter, JSON-LD, sitemap.xml e robots.txt migrados para a nova base em 2026-12-22, prontos para cadastro no Google Search Console (propriedade de domínio, verificação por DNS TXT no registro.br).
+
+## Página de resultados (2026-12-22)
+Gabriel enviou antes/depois da Biah e fotos de clientes. Criada /resultados-sekey com slider antes/depois da Biah (leitura visual: blusa vermelha = antes, top preto = depois — confirmar com ela), galeria de 3 relatos de clientes sem nome/kg/prazo inventados e avisos de resultado variável. Uma foto de cliente (1001469916) NÃO foi publicada: pessoa aparenta ser muito jovem, idade incerta — publicar só com confirmação de maioridade e autorização. Sem promessa de resultado em nenhum texto.
