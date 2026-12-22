@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://biahferreira.vercel.app/sitemap.xml
+Sitemap: https://www.biahferreira.com.br/sitemap.xml
