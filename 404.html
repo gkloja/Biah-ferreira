@@ -244,6 +244,14 @@ a,button{touch-action:manipulation;-webkit-tap-highlight-color:transparent}
 .btn-buy{position:relative;z-index:2}
 @media(hover:none){.btn:hover,.card:hover,.dn-card:hover,.guide-card:hover,.flavor:hover,.benefit:hover,.social:hover,.foot-nav a:hover,.cta-fixed:hover{transform:none}}
 @media(max-width:820px){.actions{gap:16px}.foot-cta{gap:16px}.dn,.benefits,.guides,.v4-gallery,.v4-split,.socials{gap:16px}}
+
+/* botão Sekey do menu: link direto para /sekey, setinha separada abre o submenu */
+.nav-drop-row{display:flex;align-items:center;gap:2px}
+.nav-drop-toggle{display:inline-flex;align-items:center;justify-content:center;width:36px;min-height:48px;padding:0;border:0;border-radius:999px;background:none;color:var(--text);cursor:pointer}
+.nav-drop-toggle:hover{background:var(--chip-bg);color:var(--rose-ink)}
+.nav-drop-toggle svg{width:14px;height:14px;transition:transform .25s var(--ease)}
+.nav-drop.open .nav-drop-toggle svg{transform:rotate(180deg)}
+@media(max-width:820px){.nav-drop-row{width:100%}.nav-drop-row .nav-drop-btn{flex:1;width:auto}.nav-drop-toggle{display:none}}
 </style>
 </head>
 <body>
@@ -256,7 +264,7 @@ a,button{touch-action:manipulation;-webkit-tap-highlight-color:transparent}
     <nav class="mainnav" id="menuPrincipal" aria-label="Menu principal">
       <a class="nav-link" href="/">Início</a>
       <div class="nav-drop">
-        <button class="nav-drop-btn" type="button" aria-haspopup="true" aria-expanded="false" aria-controls="submenuSekey">Sekey <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+        <div class="nav-drop-row"><a class="nav-drop-btn" href="/sekey">Sekey</a><button class="nav-drop-toggle" type="button" aria-label="Abrir submenu do Sekey" aria-haspopup="true" aria-expanded="false" aria-controls="submenuSekey"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button></div>
         <div class="nav-sub" id="submenuSekey">
           <a href="/sekey"><span class="nicon" aria-hidden="true">☀</span><span>Conhecer o Sekey<small>Day de manhã, Night à noite</small></span></a>
           <a href="/sekey-day-funciona"><span class="nicon" aria-hidden="true">🍓</span><span>Sekey Day funciona?<small>Composição e rotina da manhã</small></span></a>
@@ -314,7 +322,7 @@ a,button{touch-action:manipulation;-webkit-tap-highlight-color:transparent}
 <script>
 (function(){
   var bar=document.querySelector('.topbar');if(!bar)return;
-  var burger=bar.querySelector('.burger'),drop=bar.querySelector('.nav-drop'),dropBtn=bar.querySelector('.nav-drop-btn');
+  var burger=bar.querySelector('.burger'),drop=bar.querySelector('.nav-drop'),dropBtn=bar.querySelector('.nav-drop-toggle');
   function closeDrop(){if(drop){drop.classList.remove('open');if(dropBtn)dropBtn.setAttribute('aria-expanded','false');}}
   function closeMenu(){bar.classList.remove('menu-open');if(burger)burger.setAttribute('aria-expanded','false');closeDrop();}
   if(burger)burger.addEventListener('click',function(){
