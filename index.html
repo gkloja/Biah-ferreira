@@ -448,6 +448,13 @@ img,video,iframe{max-width:100%}
  .dn-card h3{font-size:30px}
  .v4-shot figcaption{left:8px;right:8px;font-size:.86rem}
 }
+
+/* ===== toque sem confusao perto do Comprar agora (2026-12-22) ===== */
+a,button{touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+.badge-float,.sparkle,.dn-card .orb,.buy-badge,.v4-shot figcaption,.stage-vs{pointer-events:none}
+.btn-buy{position:relative;z-index:2}
+@media(hover:none){.btn:hover,.card:hover,.dn-card:hover,.guide-card:hover,.flavor:hover,.benefit:hover,.social:hover,.foot-nav a:hover,.cta-fixed:hover{transform:none}}
+@media(max-width:820px){.actions{gap:16px}.foot-cta{gap:16px}.dn,.benefits,.guides,.v4-gallery,.v4-split,.socials{gap:16px}}
 </style>
 </head>
 <body>
