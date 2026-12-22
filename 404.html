@@ -173,7 +173,7 @@ img,video{max-width:100%}
 /* ===== premium polish v5 ===== */
 .btn{position:relative;overflow:hidden;letter-spacing:.2px}
 .btn-buy{font-size:17px;padding:18px 34px}
-.btn-buy::after{content:"";position:absolute;top:0;left:-80%;width:55%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.55),transparent);transform:skewX(-20deg);animation:btnshine 3.6s ease-in-out infinite}
+.btn-buy::after{pointer-events:none;content:"";position:absolute;top:0;left:-80%;width:55%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.55),transparent);transform:skewX(-20deg);animation:btnshine 3.6s ease-in-out infinite}
 @keyframes btnshine{0%,55%{left:-80%}85%,100%{left:130%}}
 .btn:active{transform:scale(.97)}
 .card,.dn-card,.guide-card,.video-card,.flavor{transition:transform .35s var(--ease),box-shadow .35s var(--ease),border-color .35s}

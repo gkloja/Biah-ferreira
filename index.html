@@ -391,7 +391,7 @@ img,video{max-width:100%}
 /* ===== premium polish v5 ===== */
 .btn{position:relative;overflow:hidden;letter-spacing:.2px}
 .btn-buy{font-size:17px;padding:18px 34px}
-.btn-buy::after{content:"";position:absolute;top:0;left:-80%;width:55%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.55),transparent);transform:skewX(-20deg);animation:btnshine 3.6s ease-in-out infinite}
+.btn-buy::after{pointer-events:none;content:"";position:absolute;top:0;left:-80%;width:55%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.55),transparent);transform:skewX(-20deg);animation:btnshine 3.6s ease-in-out infinite}
 @keyframes btnshine{0%,55%{left:-80%}85%,100%{left:130%}}
 .btn:active{transform:scale(.97)}
 .card,.dn-card,.guide-card,.video-card,.flavor{transition:transform .35s var(--ease),box-shadow .35s var(--ease),border-color .35s}
@@ -615,7 +615,7 @@ footer{margin-top:84px;padding:0 6px 8px}
     <h2>Continue <span class="grad">lendo</span></h2>
     <p class="sub">Todas as dúvidas sobre o Sekey, respondidas uma a uma — sem promessa milagrosa.</p>
     <div class="guides">
-<a class="guide-card" href="/sekey"><small>Página principal</small><b>Sekey Day & Night: minha experiência</b><span>O que é, sabores, rotina e como comprar com acompanhamento.</span><span class="go">Ler agora →</span></a>
+<a class="guide-card" href="/sekey"><small>Página principal</small><b>Sekey Day & Night: minha experiência</b><span>O que é, sabores, rotina e acompanhamento da Biah.</span><span class="go">Ler agora →</span></a>
 <a class="guide-card" href="/sekey-day-funciona"><small>Dúvida · manhã</small><b>Sekey Day funciona?</b><span>Cafeína, chá verde e café verde: o que esperar da rotina da manhã.</span><span class="go">Ler agora →</span></a>
 <a class="guide-card" href="/sekey-night-funciona"><small>Dúvida · noite</small><b>Sekey Night funciona?</b><span>Melatonina e chocolate belga: como ele entra no fechar do dia.</span><span class="go">Ler agora →</span></a>
 <a class="guide-card" href="/como-tomar-sekey"><small>Passo a passo</small><b>Como tomar o Sekey</b><span>Horários, preparo conforme o rótulo e as dúvidas mais comuns.</span><span class="go">Ler agora →</span></a>
