@@ -289,6 +289,13 @@ img.mini-jar{aspect-ratio:1;object-fit:cover;border-radius:22px;border:3px solid
 .reel-play b{font-size:1.02rem;text-shadow:0 2px 10px rgba(0,0,0,.6)}
 .reel-play span{font-size:.86rem;opacity:.92}
 .reel-badge{display:inline-block;padding:6px 14px;border-radius:999px;background:linear-gradient(90deg,#ff4d8d,#ff8a3d);color:#fff;font-weight:700;font-size:.82rem;letter-spacing:.04em}
+
+.phone video.covervid{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;background:#000}
+.video-duo{display:grid;grid-template-columns:1fr 1fr;gap:26px;justify-items:center;margin-top:26px}
+.video-card{text-align:center;max-width:340px}
+.video-card h3{margin:16px 0 4px;font-size:1.15rem}
+.video-card p{color:var(--muted);margin:0}
+@media(max-width:760px){.video-duo{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -444,17 +451,17 @@ img.mini-jar{aspect-ratio:1;object-fit:cover;border-radius:22px;border:3px solid
 
   <section class="reveal" aria-label="Vídeo da rotina da Biah com o Sekey">
     <div class="reel-wrap">
-      <div class="phone" style="width:min(260px,78vw)"><div class="screen">
-        <img class="cover" src="img/biah-reel-sekey.svg" width="720" height="1280" loading="lazy" alt="Capa do vídeo da Biah: rotina completa Sekey, Day Berry e Night Chocolate Belga">
-        <button type="button" class="reel-play" data-reel aria-label="Assistir ao vídeo da Biah usando o Sekey">
+      <div class="phone" style="width:min(260px,78vw)"><div class="screen" data-preview="biah-previa">
+        <img class="cover" src="img/biah-rotina-poster.svg" width="540" height="960" loading="lazy" alt="Biah na cozinha preparando o Sekey Day Berry na coqueteleira">
+        <button type="button" class="reel-play" data-video="biah-rotina" data-parts="5" aria-label="Assistir ao vídeo da rotina da manhã da Biah com o Sekey Day">
           <span class="pbtn" aria-hidden="true"><svg viewBox="0 0 24 24" width="34" height="34" fill="#fff"><path d="M8 5.5v13l11-6.5z"/></svg></span>
-          <b>Assistir ao vídeo</b><span>a rotina Day + Night dela</span>
+          <b>Assistir com som</b><span>a rotina da manhã dela · 41 segundos</span>
         </button>
       </div></div>
       <div>
-        <span class="reel-badge">▶ NOVO NO INSTAGRAM</span>
+        <span class="reel-badge">▶ VÍDEO DA BIAH</span>
         <h2>Minha rotina <span class="grad">em vídeo</span></h2>
-        <p class="sub">Postei mostrando como uso o <b>Sekey Day Berry</b> de manhã e o <b>Sekey Night Chocolate Belga</b> à noite. Toca no play pra assistir aqui mesmo — e depois me conta: time Berry ou time Chocolate Belga?</p>
+        <p class="sub">Gravei minha rotina da manhã com o <b>Sekey Day Berry</b> — e na página do Sekey tem também o vídeo da chegada do meu kit Day + Night. Toca no play pra assistir aqui mesmo, com som.</p>
         <div class="actions" style="margin-top:18px">
           <a class="btn" href="sekey/#video">Conhecer o Sekey Day + Night</a>
           <a class="btn btn-wa" href="https://chat.whatsapp.com/EsIDN3zFjqgGAZAeGKTzhX" target="_blank" rel="noopener noreferrer">Entrar no grupo</a>
@@ -504,16 +511,60 @@ document.getElementById('y').textContent=new Date().getFullYear();
 </script>
 
 <script>
-document.querySelectorAll('[data-reel]').forEach(function(btn){
-  btn.addEventListener('click',function(){
-    var f=document.createElement('iframe');
-    f.src='https://www.instagram.com/reel/DhOnIYMszyG/embed/';
-    f.title='Vídeo da Biah Ferreira usando Sekey Day e Night no Instagram';
-    f.loading='lazy';f.allow='autoplay; encrypted-media; picture-in-picture';
-    f.setAttribute('allowfullscreen','');
-    btn.replaceWith(f);
-  },{once:true});
-});
+(function(){
+  var BASE='video/';
+  function loadB64(name,parts){
+    var urls=[];
+    if(parts){for(var k=1;k<=parts;k++)urls.push(BASE+name+'.parte'+k+'.txt');}
+    else urls.push(BASE+name+'.b64.txt');
+    return Promise.all(urls.map(function(u){return fetch(u).then(function(r){if(!r.ok)throw new Error(r.status);return r.text();});})).then(function(chunks){
+      var t=chunks.join('');
+      var bin=atob(t.trim()),bytes=new Uint8Array(bin.length);
+      for(var i=0;i<bin.length;i++)bytes[i]=bin.charCodeAt(i);
+      return URL.createObjectURL(new Blob([bytes],{type:'video/mp4'}));
+    });
+  }
+  var reduced=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  document.querySelectorAll('[data-preview]').forEach(function(screen){
+    if(reduced||!('IntersectionObserver' in window))return;
+    var vid=null,loading=false;
+    var io=new IntersectionObserver(function(es){
+      es.forEach(function(e){
+        if(e.isIntersecting){
+          if(vid){vid.play().catch(function(){});}
+          else if(!loading){loading=true;loadB64(screen.getAttribute('data-preview')).then(function(url){
+            if(screen.querySelector('video.full'))return;
+            vid=document.createElement('video');
+            vid.className='covervid';vid.muted=true;vid.loop=true;vid.playsInline=true;vid.setAttribute('playsinline','');vid.setAttribute('aria-hidden','true');
+            vid.src=url;
+            var btn=screen.querySelector('.reel-play');
+            screen.insertBefore(vid,btn);
+            vid.play().catch(function(){});
+          }).catch(function(){});}
+        }else if(vid){vid.pause();}
+      });
+    },{threshold:.35});
+    io.observe(screen);
+  });
+  document.querySelectorAll('[data-video]').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var screen=btn.closest('.screen'),cover=screen.querySelector('img.cover');
+      var label=btn.querySelector('b');if(label)label.textContent='Carregando o vídeo…';
+      btn.disabled=true;
+      loadB64(btn.getAttribute('data-video'),parseInt(btn.getAttribute('data-parts')||'0',10)).then(function(url){
+        var v=document.createElement('video');
+        v.className='covervid full';v.controls=true;v.playsInline=true;v.setAttribute('playsinline','');
+        v.preload='auto';if(cover)v.poster=cover.src;
+        v.title=btn.getAttribute('aria-label')||'Vídeo da Biah Ferreira';
+        v.src=url;
+        screen.innerHTML='';screen.appendChild(v);
+        v.play().catch(function(){});
+      }).catch(function(){
+        btn.disabled=false;if(label)label.textContent='Tentar de novo';
+      });
+    },{once:false});
+  });
+})();
 </script>
 </body>
 </html>
