@@ -345,6 +345,26 @@ img.mini-jar{aspect-ratio:1;object-fit:cover;border-radius:22px;border:3px solid
 .photo-duo img{width:100%;height:auto;aspect-ratio:1;object-fit:cover;border-radius:26px;border:1px solid var(--line);box-shadow:var(--shadow)}
 .photo-duo figcaption{margin-top:8px;font-size:13.5px;color:var(--muted);text-align:center}
 @media(max-width:560px){.photo-duo{gap:10px}}
+
+/* ===== v4: galeria cinematografica + polimento ===== */
+.product-photo{filter:drop-shadow(0 26px 34px rgba(0,0,0,.35));animation:floaty 5.5s ease-in-out infinite}
+.product-photo-night{animation-delay:-2.7s}
+@keyframes floaty{0%,100%{transform:translateY(0) rotate(-1deg)}50%{transform:translateY(-12px) rotate(1deg)}}
+.dn-card,.guide-card,.card{transition:transform .45s var(--ease),box-shadow .45s var(--ease),border-color .45s}
+.dn-card:hover,.guide-card:hover{transform:translateY(-6px);box-shadow:var(--shadow)}
+.v4-band{position:relative;border-radius:32px;padding:26px 20px;margin:34px 0;overflow:hidden;border:1px solid var(--line);background:linear-gradient(120deg,rgba(255,107,129,.18),rgba(240,201,160,.12) 45%,rgba(120,70,200,.20));box-shadow:var(--shadow)}
+.v4-band h2{margin-top:0}
+.v4-gallery{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:18px}
+.v4-shot{position:relative;border-radius:24px;overflow:hidden;border:1px solid var(--line);box-shadow:0 18px 44px rgba(0,0,0,.22);background:var(--card-solid)}
+.v4-shot.wide{grid-column:1/-1}
+.v4-shot img{display:block;width:100%;height:100%;min-height:230px;object-fit:cover;transition:transform .8s var(--ease)}
+.v4-shot.wide img{min-height:300px}
+.v4-shot:hover img{transform:scale(1.06)}
+.v4-shot figcaption{position:absolute;left:12px;right:12px;bottom:12px;padding:9px 14px;border-radius:999px;background:rgba(20,4,12,.72);color:#fff5f5;font-weight:700;font-size:.92rem;backdrop-filter:blur(10px);text-align:center}
+.v4-split{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:18px}
+.v4-note{color:var(--muted);text-align:center;margin-top:14px;font-size:.95rem}
+@media(max-width:620px){.v4-gallery,.v4-split{grid-template-columns:1fr}.v4-shot img{min-height:260px}}
+@media(prefers-reduced-motion:reduce){.product-photo{animation:none}.v4-shot img{transition:none}}
 </style>
 </head>
 <body>
@@ -478,7 +498,8 @@ img.mini-jar{aspect-ratio:1;object-fit:cover;border-radius:22px;border:3px solid
   </section>
 
 
-  <section class="reveal" aria-label="Guias sobre o Sekey">
+  <section class="v4-band reveal"><h2>Preparo <span class="grad">sem complicação</span></h2><div class="v4-gallery"><figure class="v4-shot wide"><img src="../img/sekey-day-mixer.svg" width="900" height="470" loading="lazy" alt="Pote do Sekey Day ao lado de copo com gelo e mixer"><figcaption>1 · Misture conforme o rótulo</figcaption></figure><figure class="v4-shot"><img src="../img/sekey-shaker.svg" width="720" height="900" loading="lazy" alt="Mão segurando coqueteleira rosa do Sekey com a bebida pronta"><figcaption>2 · Agite e tome na hora</figcaption></figure><figure class="v4-shot"><img src="../img/sekey-night-livro.svg" width="900" height="470" loading="lazy" alt="Pote do Sekey Night ao lado de um livro em luz quente"><figcaption>3 · À noite, desacelere com o Night</figcaption></figure></div><p class="v4-note">Fotos oficiais dos produtos, cedidas pela marca para revendedores.</p></section>
+<section class="reveal" aria-label="Guias sobre o Sekey">
     <h2>Continue <span class="grad">lendo</span></h2>
     <p class="sub">Todas as dúvidas sobre o Sekey, respondidas uma a uma — sem promessa milagrosa.</p>
     <div class="guides">
