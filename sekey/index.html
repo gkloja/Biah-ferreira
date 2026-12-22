@@ -249,6 +249,50 @@ html[data-theme="dark"] .aviso .aicon{color:#ffd166}
 .team{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:20px}
 .team span{font-weight:800;font-size:14.5px;padding:11px 19px;border-radius:999px;border:1.5px solid var(--line);background:var(--card)}
 @media(prefers-reduced-motion:reduce){.cta-fixed{animation:none}}
+
+/* ---------- v3: palco de produtos (ilustrações próprias) ---------- */
+.stage{position:relative;margin:34px auto 6px;max-width:760px;border-radius:36px;overflow:hidden;border:1px solid var(--line);box-shadow:var(--shadow);display:grid;grid-template-columns:1fr 1fr}
+.stage-half{position:relative;padding:34px 14px 26px;text-align:center;overflow:hidden}
+.stage-day{background:linear-gradient(165deg,#ffe3c2 0%,#ffb59d 42%,#ff7d92 100%)}
+.stage-night{background:linear-gradient(165deg,#2c1a5e 0%,#1b0f3d 55%,#0d0620 100%)}
+.stage-half::after{content:"";position:absolute;inset:auto -20% -46% -20%;height:62%;background:radial-gradient(ellipse at center,rgba(255,255,255,.5),transparent 68%)}
+.stage-night::after{background:radial-gradient(ellipse at center,rgba(150,110,255,.42),transparent 68%)}
+.stage .sun{position:absolute;top:20px;left:22px;width:64px;height:64px;border-radius:50%;background:radial-gradient(circle at 40% 40%,#fff8d6,#ffd166 62%,rgba(255,209,102,0) 74%);animation:pulse 4s ease-in-out infinite}
+.stage .moon{position:absolute;top:18px;right:24px;width:46px;height:46px;border-radius:50%;background:radial-gradient(circle at 36% 36%,#fff,#d9d4ff);box-shadow:-14px 4px 0 0 #24124d}
+.stage .star{position:absolute;color:#ffe9a8;animation:twinkle 3s ease-in-out infinite}
+.jar{position:relative;z-index:2;width:min(196px,42vw);height:auto;filter:drop-shadow(0 24px 26px rgba(0,0,0,.34));animation:jarFloat 5s ease-in-out infinite}
+.jar-night{animation-delay:1.3s}
+@keyframes jarFloat{0%,100%{transform:translateY(0) rotate(-1.2deg)}50%{transform:translateY(-13px) rotate(1.2deg)}}
+.stage-tag{position:relative;z-index:2;display:inline-block;margin-top:8px;font-weight:900;font-size:13.5px;padding:8px 16px;border-radius:999px;background:rgba(255,255,255,.88);color:#7a1030;box-shadow:0 10px 24px rgba(0,0,0,.18)}
+.stage-night .stage-tag{background:rgba(255,255,255,.14);color:#efe9ff;border:1px solid rgba(255,255,255,.35);backdrop-filter:blur(6px)}
+.stage-vs{position:absolute;z-index:3;left:50%;top:50%;transform:translate(-50%,-50%);width:54px;height:54px;display:grid;place-items:center;border-radius:50%;background:var(--card-solid);border:2px solid var(--line);font-family:var(--display);font-style:italic;font-weight:700;font-size:20px;box-shadow:0 16px 38px rgba(0,0,0,.3)}
+.stage-note{text-align:center;font-size:12px;color:var(--soft);margin-top:10px}
+.trust{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:26px}
+.trust div{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:18px 14px;text-align:center;font-size:14px;color:var(--muted);backdrop-filter:blur(10px)}
+.trust b{display:block;color:var(--text);font-size:15.5px;margin:8px 0 2px}
+.trust .ticon{width:42px;height:42px;margin:0 auto;display:grid;place-items:center;border-radius:50%;background:var(--chip-bg);color:var(--rose-ink)}
+.trust .ticon svg{width:21px;height:21px}
+@media(max-width:640px){.trust{grid-template-columns:1fr}.stage-half{padding:26px 6px 20px}}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;max-width:760px;margin:18px auto 0}
+.step{position:relative;background:var(--card);border:1px solid var(--line);border-radius:22px;padding:24px 18px 20px;text-align:center;backdrop-filter:blur(10px)}
+.step .num{position:absolute;top:-15px;left:50%;transform:translateX(-50%);width:32px;height:32px;display:grid;place-items:center;border-radius:50%;background:linear-gradient(140deg,#ff6b81,#e83a55);color:#fff;font-weight:900;box-shadow:0 10px 22px rgba(232,58,85,.4)}
+.step b{display:block;margin:8px 0 4px;font-size:16px}.step p{font-size:14px;color:var(--muted)}
+@media(max-width:640px){.steps{grid-template-columns:1fr}}
+.compare{max-width:760px;margin:18px auto 0;border-radius:26px;overflow:hidden;border:1px solid var(--line);box-shadow:0 20px 48px rgba(0,0,0,.14)}
+.compare table{width:100%;border-collapse:collapse;background:var(--card-solid);font-size:15px}
+.compare th,.compare td{padding:15px 16px;text-align:left;vertical-align:top}
+.compare thead th{color:#fff;font-family:var(--display);font-size:22px}
+.compare thead th:first-child{background:var(--card-solid);color:var(--soft);font-family:var(--font);font-size:11px;letter-spacing:2px;text-transform:uppercase}
+.compare thead .th-day{background:linear-gradient(135deg,#ff8a5c,#e83a55)}
+.compare thead .th-night{background:linear-gradient(135deg,#4a2b7a,#1c0f38)}
+.compare tbody th{color:var(--soft);font-size:12px;letter-spacing:1.4px;text-transform:uppercase;width:26%}
+.compare tbody tr{border-top:1px solid var(--line)}
+.compare td{color:var(--muted)}
+@media(max-width:560px){.compare th,.compare td{padding:12px 10px;font-size:13.5px}.compare thead th{font-size:18px}}
+.ing-icons{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px;position:relative}
+.ing-icons span{display:inline-flex;align-items:center;gap:7px;font-size:12.5px;font-weight:700;padding:7px 12px;border-radius:999px;background:rgba(255,255,255,.2);border:1px solid rgba(255,255,255,.42)}
+.ing-icons svg{width:15px;height:15px;flex:none}
+@media(prefers-reduced-motion:reduce){.jar,.stage .sun{animation:none}}
 </style>
 </head>
 <body>
@@ -281,6 +325,43 @@ html[data-theme="dark"] .aviso .aicon{color:#ffd166}
     <div class="team" aria-hidden="true"><span>☀ Time Berry 🍓</span><span>☾ Time Chocolate Belga 🍫</span></div>
   </header>
 
+
+  <div class="stage reveal" aria-label="Ilustrações dos potes Sekey Day e Sekey Night">
+    <div class="stage-half stage-day"><span class="sun" aria-hidden="true"></span><svg class="jar jar-day" viewBox="0 0 200 250" role="img" aria-label="Ilustração de pote Sekey Day">
+<defs><linearGradient id="jbd1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff8a5c"/><stop offset="1" stop-color="#e83a55"/></linearGradient>
+<linearGradient id="jld1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#fff1e6"/></linearGradient></defs>
+<ellipse cx="100" cy="238" rx="62" ry="9" fill="rgba(0,0,0,.28)"/>
+<rect x="42" y="18" width="116" height="34" rx="12" fill="url(#jld1)"/>
+<path d="M52 24v22M68 24v22M84 24v22M100 24v22M116 24v22M132 24v22M148 24v22" stroke="rgba(0,0,0,.10)" stroke-width="5" stroke-linecap="round"/>
+<path d="M36 62c0-8 7-13 15-13h98c8 0 15 5 15 13v158c0 13-10 22-23 22H59c-13 0-23-9-23-22z" fill="url(#jbd1)"/>
+<path d="M48 66c-4 52-4 104 2 158" stroke="rgba(255,255,255,.5)" stroke-width="10" stroke-linecap="round" fill="none"/>
+<rect x="52" y="86" width="96" height="104" rx="18" fill="#fff7f2"/>
+<circle cx="100" cy="112" r="17" fill="#d92b4f"/><text x="100" y="119" text-anchor="middle" font-size="19" fill="#fff" font-family="Outfit,sans-serif" font-weight="800">☀</text>
+<text x="100" y="150" text-anchor="middle" font-size="17.5" fill="#33121c" font-family="Outfit,sans-serif" font-weight="900">Sekey Day</text>
+<text x="100" y="168" text-anchor="middle" font-size="8.6" letter-spacing="1.4" fill="#d92b4f" font-family="Outfit,sans-serif" font-weight="800">MORANGO · BERRY</text>
+<rect x="76" y="178" width="48" height="3" rx="2" fill="#d92b4f" opacity=".55"/>
+<circle cx="38" cy="150" r="17" fill="#ff3355"/><path d="M38 132c2-8 10-12 16-11-3 7-9 11-16 11zm0 0c-2-8-10-12-16-11 3 7 9 11 16 11z" fill="#2fbf71"/><circle cx="32" cy="146" r="2" fill="#ffd9de"/><circle cx="43" cy="153" r="2" fill="#ffd9de"/><circle cx="36" cy="159" r="2" fill="#ffd9de"/></svg><br><span class="stage-tag">☀ Manhã · morango/berry</span></div>
+    <div class="stage-half stage-night"><span class="moon" aria-hidden="true"></span>
+      <svg class="star" style="top:26px;left:26px" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0l2.6 9.4L24 12l-9.4 2.6L12 24l-2.6-9.4L0 12l9.4-2.6z"/></svg>
+      <svg class="star" style="top:84px;left:14%;animation-delay:1.1s" width="11" height="11" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0l2.6 9.4L24 12l-9.4 2.6L12 24l-2.6-9.4L0 12l9.4-2.6z"/></svg>
+      <svg class="jar jar-night" viewBox="0 0 200 250" role="img" aria-label="Ilustração de pote Sekey Night">
+<defs><linearGradient id="jbn1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4a2b7a"/><stop offset="1" stop-color="#1c0f38"/></linearGradient>
+<linearGradient id="jln1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#efe9ff"/></linearGradient></defs>
+<ellipse cx="100" cy="238" rx="62" ry="9" fill="rgba(0,0,0,.28)"/>
+<rect x="42" y="18" width="116" height="34" rx="12" fill="url(#jln1)"/>
+<path d="M52 24v22M68 24v22M84 24v22M100 24v22M116 24v22M132 24v22M148 24v22" stroke="rgba(0,0,0,.10)" stroke-width="5" stroke-linecap="round"/>
+<path d="M36 62c0-8 7-13 15-13h98c8 0 15 5 15 13v158c0 13-10 22-23 22H59c-13 0-23-9-23-22z" fill="url(#jbn1)"/>
+<path d="M48 66c-4 52-4 104 2 158" stroke="rgba(255,255,255,.5)" stroke-width="10" stroke-linecap="round" fill="none"/>
+<rect x="52" y="86" width="96" height="104" rx="18" fill="#f4efff"/>
+<circle cx="100" cy="112" r="17" fill="#5b3a9e"/><text x="100" y="119" text-anchor="middle" font-size="19" fill="#fff" font-family="Outfit,sans-serif" font-weight="800">☾</text>
+<text x="100" y="150" text-anchor="middle" font-size="17.5" fill="#33121c" font-family="Outfit,sans-serif" font-weight="900">Sekey Night</text>
+<text x="100" y="168" text-anchor="middle" font-size="8.6" letter-spacing="1.4" fill="#5b3a9e" font-family="Outfit,sans-serif" font-weight="800">CHOCOLATE BELGA</text>
+<rect x="76" y="178" width="48" height="3" rx="2" fill="#5b3a9e" opacity=".55"/>
+<g transform="rotate(-14 42 150)"><rect x="24" y="132" width="36" height="36" rx="7" fill="#5a3421"/><path d="M42 132v36M24 150h36" stroke="#3c2013" stroke-width="4"/><rect x="29" y="137" width="9" height="9" rx="2" fill="#7a4a2d"/></g><path d="M150 128l2.5 7 7 2.5-7 2.5-2.5 7-2.5-7-7-2.5 7-2.5z" fill="#ffe9a8"/></svg><br><span class="stage-tag">☾ Noite · chocolate belga</span></div>
+    <span class="stage-vs" aria-hidden="true">vs</span>
+  </div>
+  <p class="stage-note">Ilustrações próprias da página, só para você reconhecer os produtos da rotina.</p>
+
   <div class="vs-wrap reveal">
     <div class="vs-badge" aria-hidden="true">vs</div>
     <div class="dn">
@@ -296,7 +377,7 @@ html[data-theme="dark"] .aviso .aicon{color:#ffd166}
           <li>Extrato de chá verde e de café verde</li>
           <li>L-carnitina e psyllium</li>
           <li>Vitaminas</li>
-        </ul>
+        </ul><div class="ing-icons"><span><svg viewBox="0 0 24 24" fill="currentColor"><path d="M13 2L4 14h6l-1 8 9-12h-6z"/></svg> Cafeína</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M5 19C5 10 12 4 20 4c0 8-6 15-15 15zm0 0c3-6 7-10 12-12"/></svg> Chá verde</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M5 19C5 10 12 4 20 4c0 8-6 15-15 15zm0 0c3-6 7-10 12-12"/></svg> Café verde</span></div>
         <p class="dn-note"><strong>Atenção:</strong> tem cafeína. Se você é sensível a café ou já toma outro estimulante, considere isso antes.</p>
       </article>
       <article class="dn-card dn-night">
@@ -311,7 +392,7 @@ html[data-theme="dark"] .aviso .aicon{color:#ffd166}
           <li>Triptofano e magnésio</li>
           <li>Colágeno hidrolisado</li>
           <li>Vitaminas do complexo B</li>
-        </ul>
+        </ul><div class="ing-icons"><span><svg viewBox="0 0 24 24" fill="currentColor"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg> Melatonina</span><span><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21s-7.5-4.9-10-9.3C.4 8.6 2.3 5 5.7 5c2 0 3.4 1.1 4.3 2.4h4C15 6.1 16.4 5 18.4 5c3.4 0 5.3 3.6 3.6 6.7C19.5 16.1 12 21 12 21z" transform="scale(.92) translate(1 0)"/></svg> Triptofano</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M5 19C5 10 12 4 20 4c0 8-6 15-15 15zm0 0c3-6 7-10 12-12"/></svg> Magnésio</span></div>
         <p class="dn-note">É o meu ritual de desacelerar antes de dormir: preparo conforme o rótulo e fecho o dia.</p>
       </article>
     </div>
@@ -321,6 +402,13 @@ html[data-theme="dark"] .aviso .aicon{color:#ffd166}
     <img src="../foto.jpg" alt="Biah Ferreira" width="88" height="88">
     <p><strong>Oi, eu sou a Biah Ferreira!</strong><br>
     <span class="muted">Criadora de conteúdo de beleza, moda e lifestyle do Rio de Janeiro. Comecei a usar o Sekey Day de manhã e o Sekey Night à noite e criei um grupo no WhatsApp para trocar experiência com outras meninas: rotina, dúvidas e relatos reais.</span></p>
+  </div>
+
+
+  <div class="trust reveal" aria-label="Por que comprar com a Biah">
+    <div><span class="ticon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.5 8.5 0 0 1-12.4 7.5L3 21l2-5.6A8.5 8.5 0 1 1 21 11.5z"/></svg></span><b>Acompanhamento no grupo</b>dúvidas e rotina, sem ficar sozinha</div>
+    <div><span class="ticon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg></span><b>Rotina real</b>o que eu uso de manhã e à noite</div>
+    <div><span class="ticon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-8-5.3-8-11a5 5 0 0 1 8-3.6A5 5 0 0 1 20 10c0 5.7-8 11-8 11z"/></svg></span><b>Compra com a Biah</b>direto comigo, com passo a passo</div>
   </div>
 
   <div class="actions reveal" style="justify-content:center;margin-top:24px">
@@ -344,7 +432,29 @@ html[data-theme="dark"] .aviso .aicon{color:#ffd166}
         <div class="tbody"><b>Todos os dias — no grupo</b><p>Conto como foi — sabor, praticidade e como me senti na rotina — e respondo as dúvidas das meninas.</p></div>
       </div>
     </div>
-    <p class="sub" style="margin-top:20px">Você é do time berry ou do time chocolate belga?</p>
+
+    <div class="steps">
+      <div class="step"><span class="num">1</span><b>Prepare conforme o rótulo</b><p>É pó: siga a medida e o modo de preparo indicados na embalagem.</p></div>
+      <div class="step"><span class="num">2</span><b>Day de manhã, Night à noite</b><p>Cada um no seu momento — o Day tem cafeína, o Night tem melatonina.</p></div>
+      <div class="step"><span class="num">3</span><b>Conte no grupo</b><p>Relate sabor e praticidade e tire dúvidas com as meninas.</p></div>
+    </div>
+    <p class="sub" style="margin-top:26px">Você é do time berry ou do time chocolate belga?</p>
+  </section>
+
+
+  <section class="reveal">
+    <h2>Day vs Night <span class="grad">lado a lado</span></h2>
+    <p class="sub">O resumo rápido para você não confundir os dois.</p>
+    <div class="compare"><table>
+      <thead><tr><th scope="col">Comparando</th><th scope="col" class="th-day">☀ Sekey Day</th><th scope="col" class="th-night">☾ Sekey Night</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Momento</th><td>Manhã, no começo do dia</td><td>Noite, antes de dormir</td></tr>
+        <tr><th scope="row">Sabor</th><td>Morango/berry</td><td>Chocolate belga</td></tr>
+        <tr><th scope="row">Destaques da composição divulgada</th><td>Cafeína, chá verde, café verde, L-carnitina, psyllium e vitaminas</td><td>Melatonina, triptofano, magnésio, colágeno hidrolisado e vitaminas do complexo B</td></tr>
+        <tr><th scope="row">Atenção</th><td>Tem cafeína — sensíveis a café devem considerar</td><td>Tem melatonina — siga o rótulo e o horário da noite</td></tr>
+        <tr><th scope="row">Formato</th><td colspan="2">Suplemento alimentar em pó · 210 g · não substitui refeição</td></tr>
+      </tbody>
+    </table></div>
   </section>
 
   <section class="reveal">
