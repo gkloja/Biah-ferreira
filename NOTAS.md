@@ -10,3 +10,6 @@ Novas fotos oficiais incorporadas com a mesma autorização: lifestyle Day Berry
 
 ## Guia Oficial da Parceira Hust (2026-12-22)
 Gabriel enviou o guia oficial de parceiras. Aproveitado no site, reescrito: sabores completos da linha (Day morango/melancia/limão; Night chocolate belga/maracujá/abacaxi), compra pela loja oficial com entrega/rastreio e acompanhamento da Biah, marca criada por mulheres e perfil oficial @eisekey. NÃO publicado: comissões, carreira, premiações, scripts/ganchos internos e alegações de resultado do guia — o site mantém o padrão honesto (rotina, composição, experiência, cuidados), alinhado à regra de comunicação responsável do próprio guia.
+
+## Link de compra de parceira (2026-12-22)
+Gabriel enviou o link oficial de compra da parceira Biah (loja oficial via B4You): https://pv.b4you.com.br/pages/7622e6c3-ff9f-4cfc-802b-09aa9a764492/qEMtVMqiC9 — a pessoa escolhe o produto e compra direto. Botões "Quero comprar agora"/"Comprar na loja oficial" adicionados ao site com rel="noopener sponsored", ao lado do caminho do grupo de WhatsApp (dúvidas/acompanhamento). Sem preço, promessa ou urgência falsa no texto ao redor.
