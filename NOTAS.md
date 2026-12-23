@@ -31,3 +31,6 @@ Gabriel enviou pacote .rar com 43 fotos disponibilizadas pela marca. Criada /rec
 
 ## Arte de resultados 24h (2026-12-23)
 Gabriel enviou arte chamativa do antes/depois da Biah. Corrigida antes de publicar: pote vermelho Berry como Sekey DAY (estava Night), chocolate como Night, checks de resultado trocados por perguntas (“Será que funciona?”, “Menos inchaço?”, “Minha experiência”), ordem antes top preto → depois blusa vermelha conferida. Publicada em destaque em /resultados-sekey como `img/sekey-antes-e-depois-24-horas-biah-ferreira.svg` (webp embutido), com alt, legenda de relato pessoal e ImageObject schema para Google Imagens.
+
+## Página do grupo (2026-12-23)
+Nova página /grupo-sekey apresentando o Grupo Vip De Promoções no WhatsApp (dicas, relatos, receitas, Celeste, regras), SEO para "grupo Sekey no WhatsApp". Link de divulgação recomendado: https://www.biahferreira.com.br/grupo-sekey no lugar do convite cru. Sem preço, sem promessa, sem urgência inventada.
