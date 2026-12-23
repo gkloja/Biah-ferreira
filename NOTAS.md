@@ -37,3 +37,6 @@ Nova página /grupo-sekey apresentando o Grupo Vip De Promoções no WhatsApp (d
 
 ## Página do cupom (2026-12-23)
 Gabriel informou o cupom BIAHSEKEY10 (10% de desconto, sem validade). Criada /cupom-sekey mostrando o código direto, com botão copiar e passo a passo, SEO para "cupom Sekey"; grupo como convite depois do cupom, sem trancar o código. Aviso honesto de conferir condições/acúmulo no carrinho da loja oficial.
+
+## Página de composição (2026-12-23)
+Gabriel enviou foto da tabela nutricional. Conferida: é do Sekey Day (cafeína 200 mg, Laranja Moro 300 mg, L-Carnitina 450 mg por porção de 10 g) e bate com a página oficial do Day. Criada /composicao-sekey com tabela Day completa em texto + foto de apoio otimizada e tabela do Night Chocolate Belga transcrita da página oficial, com aviso para conferir o rótulo por possíveis diferenças entre sabores/lotes. Sem alegação de queima/emagrecimento; aviso de cafeína para sensíveis.
