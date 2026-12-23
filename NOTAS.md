@@ -34,3 +34,6 @@ Gabriel enviou arte chamativa do antes/depois da Biah. Corrigida antes de public
 
 ## Página do grupo (2026-12-23)
 Nova página /grupo-sekey apresentando o Grupo Vip De Promoções no WhatsApp (dicas, relatos, receitas, Celeste, regras), SEO para "grupo Sekey no WhatsApp". Link de divulgação recomendado: https://www.biahferreira.com.br/grupo-sekey no lugar do convite cru. Sem preço, sem promessa, sem urgência inventada.
+
+## Página do cupom (2026-12-23)
+Gabriel informou o cupom BIAHSEKEY10 (10% de desconto, sem validade). Criada /cupom-sekey mostrando o código direto, com botão copiar e passo a passo, SEO para "cupom Sekey"; grupo como convite depois do cupom, sem trancar o código. Aviso honesto de conferir condições/acúmulo no carrinho da loja oficial.
