@@ -25,3 +25,6 @@ Domínio biahferreira.com.br instalado na Vercel; biahferreira.vercel.app redire
 
 ## Página de resultados (2026-12-22)
 Gabriel enviou antes/depois da Biah e fotos de clientes. Criada /resultados-sekey com slider antes/depois da Biah (leitura visual: blusa vermelha = antes, top preto = depois — confirmar com ela), galeria de 3 relatos de clientes sem nome/kg/prazo inventados e avisos de resultado variável. Uma foto de cliente (1001469916) NÃO foi publicada: pessoa aparenta ser muito jovem, idade incerta — publicar só com confirmação de maioridade e autorização. Sem promessa de resultado em nenhum texto.
+
+## Página de receitas (2026-12-23)
+Gabriel enviou pacote .rar com 43 fotos disponibilizadas pela marca. Criada /receitas-sekey só com as 6 fotos de receitas (drink refrescante de morango com Sekey Day e panqueca proteica com calda de Sekey Night chocolate), transcritas em texto com aviso para conferir a dose no rótulo (material usa 2 scoops). NÃO publicados: stories com preço/urgência, cards "ANOTA AÍ" de outros produtos com alegações fortes e cards de produto com promessas embutidas.
