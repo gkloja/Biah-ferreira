@@ -28,3 +28,6 @@ Gabriel enviou antes/depois da Biah e fotos de clientes. Criada /resultados-seke
 
 ## Página de receitas (2026-12-23)
 Gabriel enviou pacote .rar com 43 fotos disponibilizadas pela marca. Criada /receitas-sekey só com as 6 fotos de receitas (drink refrescante de morango com Sekey Day e panqueca proteica com calda de Sekey Night chocolate), transcritas em texto com aviso para conferir a dose no rótulo (material usa 2 scoops). NÃO publicados: stories com preço/urgência, cards "ANOTA AÍ" de outros produtos com alegações fortes e cards de produto com promessas embutidas.
+
+## Arte de resultados 24h (2026-12-23)
+Gabriel enviou arte chamativa do antes/depois da Biah. Corrigida antes de publicar: pote vermelho Berry como Sekey DAY (estava Night), chocolate como Night, checks de resultado trocados por perguntas (“Será que funciona?”, “Menos inchaço?”, “Minha experiência”), ordem antes top preto → depois blusa vermelha conferida. Publicada em destaque em /resultados-sekey como `img/sekey-antes-e-depois-24-horas-biah-ferreira.svg` (webp embutido), com alt, legenda de relato pessoal e ImageObject schema para Google Imagens.
