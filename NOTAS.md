@@ -40,3 +40,6 @@ Gabriel informou o cupom BIAHSEKEY10 (10% de desconto, sem validade). Criada /cu
 
 ## Página de composição (2026-12-23)
 Gabriel enviou foto da tabela nutricional. Conferida: é do Sekey Day (cafeína 200 mg, Laranja Moro 300 mg, L-Carnitina 450 mg por porção de 10 g) e bate com a página oficial do Day. Criada /composicao-sekey com tabela Day completa em texto + foto de apoio otimizada e tabela do Night Chocolate Belga transcrita da página oficial, com aviso para conferir o rótulo por possíveis diferenças entre sabores/lotes. Sem alegação de queima/emagrecimento; aviso de cafeína para sensíveis.
+
+## Página de sabores (2026-12-24)
+Criada /sabores-sekey com os seis sabores oficiais (Day morango berry/melancia/limão; Night chocolate belga/maracujá/abacaxi), cards visuais, como escolher pelo paladar, FAQ schema, sitemap 12 URLs, menu/footer em todas as páginas e links internos reforçados (composição→cupom/grupo/receitas/sabores). Sem promessa de resultado; compra só pela foto do pote com selo Comprar + CTA final no link afiliado exato. Checagem site:biahferreira.com.br na ferramenta de busca em 24/12 não retornou resultados (limitação da ferramenta); busca pelo domínio mostrou /composicao-sekey — Search Console continua sendo a fonte da verdade sobre indexação.
