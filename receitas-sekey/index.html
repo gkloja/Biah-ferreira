@@ -1,6 +1,10 @@
 <!DOCTYPE html>
 <html lang="pt-BR" data-theme="light">
 <head>
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-NFJQPT4B');</script>
+<!-- End Google Tag Manager -->
+
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="google-site-verification" content="5l9D9GqSjm9icV81gSKZFZOGObohQjhTwFp3qHdPvdU">
@@ -640,6 +644,10 @@ a{-webkit-tap-highlight-color:rgba(232,58,85,.18)}
 </head>
 
 <body>
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-NFJQPT4B" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+
 <div class="fx" aria-hidden="true"><i class="r1"></i><i class="r2"></i><i class="r3"></i></div>
 <main class="page">
   <div class="topbar">
@@ -953,6 +961,33 @@ document.getElementById('y').textContent=new Date().getFullYear();
 })();
 </script>
 
+<script>
+(function(){
+  window.dataLayer=window.dataLayer||[];
+  function pushEvent(nome,detalhes){var e={event:nome,pagina:location.pathname};if(detalhes){for(var k in detalhes)e[k]=detalhes[k];}window.dataLayer.push(e);}
+  document.addEventListener('click',function(ev){
+    var a=ev.target.closest?ev.target.closest('a'):null;
+    if(a&&a.href){
+      if(a.href.indexOf('pv.b4you.com.br')>-1){pushEvent('clique_comprar',{destino:'loja_oficial_afiliada',texto:(a.textContent||'').trim().slice(0,80)});}
+      else if(a.href.indexOf('chat.whatsapp.com')>-1){pushEvent('clique_grupo_whatsapp',{destino:'grupo_whatsapp',texto:(a.textContent||'').trim().slice(0,80)});}
+      else if(a.pathname==='/grupo-sekey'){pushEvent('clique_pagina_grupo',{destino:'grupo-sekey'});}
+      else if(a.pathname==='/cupom-sekey'){pushEvent('clique_pagina_cupom',{destino:'cupom-sekey'});}
+    }
+    var btn=ev.target.closest?ev.target.closest('#copiarCupom'):null;
+    if(btn){pushEvent('copiar_cupom',{cupom:'BIAHSEKEY10'});}
+  },true);
+  try{
+    if(!localStorage.getItem('biah-cookies-ok')){
+      var bar=document.createElement('div');
+      bar.setAttribute('role','region');bar.setAttribute('aria-label','Aviso de cookies');
+      bar.style.cssText='position:fixed;left:12px;bottom:12px;z-index:999;max-width:min(320px,calc(100vw - 120px));background:#fff6f1;color:#33121c;border:1px solid #f0c9a0;border-radius:16px;padding:12px 14px;font:400 13px/1.45 Outfit,system-ui,sans-serif;box-shadow:0 8px 28px rgba(51,18,28,.16)';
+      bar.innerHTML='Usamos cookies para entender as visitas e melhorar o site. <button type="button" style="margin-left:6px;background:#e83a55;color:#fff;border:0;border-radius:999px;padding:6px 14px;font:700 13px Outfit,system-ui,sans-serif;cursor:pointer">Entendi</button>';
+      bar.querySelector('button').addEventListener('click',function(){try{localStorage.setItem('biah-cookies-ok','1');}catch(e){}bar.remove();pushEvent('cookies_aceitos',{});});
+      document.body.appendChild(bar);
+    }
+  }catch(e){}
+})();
+</script>
 </body>
 </html>
 
